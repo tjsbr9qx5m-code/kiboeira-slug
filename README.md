@@ -4,7 +4,7 @@ Juego de disparos y plataformas: Eira y Kibo escapan de la oficina y cruzan 6 ni
 
 ## Cómo jugar
 
-**[Jugar ahora](https://tjsbr9qx5m-code.github.io/kiboeira-slug/)**, en computadora o celular. También puedes descargar `gato-slug.html` y abrirlo en el navegador.
+**[Jugar ahora](https://slug.kiboeira.com)**, en computadora o celular. También puedes descargar `index.html` y abrirlo en el navegador.
 
 | Acción | Computadora | Celular |
 |---|---|---|
